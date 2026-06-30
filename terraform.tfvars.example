@@ -1,0 +1,24 @@
+# AWS Region
+aws_region = "us-east-1"
+
+# Project name (used for resource naming)
+project_name = "openab"
+
+# Bot instance name
+bot_name = "mybot"
+
+# Discord bot token (get from https://discord.com/developers/applications)
+discord_bot_token = "YOUR_DISCORD_BOT_TOKEN_HERE"
+
+# Raw URL of your config.toml GitHub Gist
+config_gist_url = "https://gist.githubusercontent.com/YOUR_USER/GIST_ID/raw/config.toml"
+
+# Container image
+openab_image = "ghcr.io/openabdev/openab:latest"
+
+# Task resources (256 CPU = 0.25 vCPU, 512 MB memory)
+task_cpu    = 256
+task_memory = 512
+
+# Backend agent
+backend_agent = "openab"
